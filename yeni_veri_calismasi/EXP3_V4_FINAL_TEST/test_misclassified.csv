@@ -1,0 +1,12 @@
+raw_id,family_id,domain,method,payload,file_path,width,height,n_patches,y_true,pred_norm_lse,prob_norm_lse,pred_max,prob_max,pred_top2,prob_top2
+123,FAM_0122,SSC_android_icon,LSB,1_Plaintext_LoremIpsum,stegano/1_Plaintext_LoremIpsum/LSB/SSC_android_icon/123__128x128__output_icon_4198.png,128,128,4,1,0,0.301881,1,0.575693,0,0.41559
+268,FAM_0266,BCC_pokemon,BPCS,2_Structured_Binary,stegano/2_Structured_Binary/BPCS/BCC_pokemon/028__BCC__170.png,256,256,16,1,0,0.002681,0,0.038373,0,0.00933
+296,FAM_0293,BCC_pokemon,BPCS,1_Plaintext_LoremIpsum,stegano/1_Plaintext_LoremIpsum/BPCS/BCC_pokemon/056__BCC__25-belle.png,256,256,16,1,0,0.067694,1,0.534858,0,0.10452
+296,FAM_0293,BCC_pokemon,BPCS,4_Encrypted_AES256,stegano/4_Encrypted_AES256/BPCS/BCC_pokemon/056__BCC__25-belle.png,256,256,16,1,0,0.299824,1,0.872547,0,0.160655
+299,FAM_0296,BCC_pokemon,BPCS,2_Structured_Binary,stegano/2_Structured_Binary/BPCS/BCC_pokemon/059__BCC__254-mega.png,256,256,16,1,0,0.363032,1,0.898385,1,0.609907
+366,FAM_0358,BCC_pokemon,RAW,NONE,raw/BCC_pokemon/126__BCC__432.png,256,256,16,0,1,0.999979,1,0.999998,1,0.999997
+557,FAM_0546,Gray,LSB,2_Structured_Binary,stegano/2_Structured_Binary/LSB/Gray/077__Gray__3433.png,256,256,16,1,0,0.023641,0,0.055215,0,0.05322
+649,FAM_0638,Gray,LSB,2_Structured_Binary,stegano/2_Structured_Binary/LSB/Gray/169__Gray__6950.png,256,256,16,1,0,0.44266,1,0.888979,1,0.828361
+696,FAM_0685,Gray,LSB,2_Structured_Binary,stegano/2_Structured_Binary/LSB/Gray/216__Gray__9039.png,256,256,16,1,0,0.057388,0,0.211464,0,0.171879
+705,FAM_0694,Gray,LSB,2_Structured_Binary,stegano/2_Structured_Binary/LSB/Gray/225__Gray__941.png,256,256,16,1,0,0.300049,1,0.741773,1,0.718928
+706,FAM_0695,Gray,LSB,2_Structured_Binary,stegano/2_Structured_Binary/LSB/Gray/226__Gray__9436.png,256,256,16,1,0,0.026662,0,0.197422,0,0.125085

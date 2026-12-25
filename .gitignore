@@ -1,0 +1,46 @@
+# === Ham Veri Setleri ===
+train/
+validation/
+test/
+
+# === Büyük Arşivler ve Geçici Çıktılar ===
+çıktı_klasörü/
+scratch/
+*.zip
+*.npz
+*.joblib
+*.pkl
+
+# === Eski / Ara Deney Çıktıları ve Ara Ağırlıklar ===
+# Not: webapp/backend/weights/best_model.pt ve best_model_exp5.pt bilinçli olarak DAHİL EDİLİR.
+yeni_veri_calismasi/**/outputs*/
+yeni_veri_calismasi/**/smoke_test*/
+yeni_veri_calismasi/**/cached_features/
+yeni_veri_calismasi/EXP3_V3_FULL_VALIDATION/extracted_v3_runs/
+yeni_veri_calismasi/**/*.pt
+yeni_veri_calismasi/**/*.pth
+
+# === Python ve Sanal Ortamlar ===
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+
+# === Frontend Bağımlılıkları ve Build Çıktıları ===
+node_modules/
+webapp/frontend/dist/
+*.log
+
+# === Ortam Değişkenleri (.env.example korunur) ===
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# === İşletim Sistemi Geçici Dosyaları ===
+.DS_Store
+Thumbs.db

@@ -1,0 +1,305 @@
+{
+  "ckpt_sel_8_raw_ids": [
+    55,
+    85,
+    375,
+    381,
+    494,
+    595,
+    850,
+    958
+  ],
+  "val_total_images": 1872,
+  "val_total_patches": 48867,
+  "test_accessed": false,
+  "max": {
+    "eval_seconds": 642.51,
+    "ckpt_epoch": 8,
+    "train_pooling": "max",
+    "pooling_metrics_full": {
+      "max": {
+        "accuracy": 0.9193376068376068,
+        "balanced_accuracy": 0.9181134259259259,
+        "roc_auc": 0.9723387667181069,
+        "macro_precision": 0.7397947777104255,
+        "macro_recall": 0.9181134259259259,
+        "macro_f1": 0.7953928058282997,
+        "raw_precision": 0.4870848708487085,
+        "stego_precision": 0.9925046845721424,
+        "raw_recall": 0.9166666666666666,
+        "stego_recall": 0.9195601851851852,
+        "pred_stego_rate": 0.8552350427350427,
+        "selection_score": 0.9452260963220165,
+        "prob_summary": {
+          "all_min": 0.0068170297890901566,
+          "all_mean": 0.8188684582710266,
+          "all_max": 0.9998703002929688,
+          "raw_mean": 0.16256433725357056,
+          "stego_mean": 0.8735604286193848
+        },
+        "per_class": {
+          "RAW": {
+            "precision": 0.4870848708487085,
+            "recall": 0.9166666666666666,
+            "f1": 0.636144578313253,
+            "support": 144
+          },
+          "STEGO": {
+            "precision": 0.9925046845721424,
+            "recall": 0.9195601851851852,
+            "f1": 0.9546410333433464,
+            "support": 1728
+          }
+        },
+        "confusion_matrix": [
+          [
+            132,
+            12
+          ],
+          [
+            139,
+            1589
+          ]
+        ],
+        "loss": 0.20350278913974762
+      },
+      "top2": {
+        "accuracy": 0.875534188034188,
+        "balanced_accuracy": 0.9039351851851851,
+        "roc_auc": 0.9681331179269547,
+        "macro_precision": 0.6850480607253386,
+        "macro_recall": 0.9039351851851851,
+        "macro_f1": 0.7324439662549234,
+        "raw_precision": 0.37604456824512533,
+        "stego_precision": 0.9940515532055518,
+        "raw_recall": 0.9375,
+        "stego_recall": 0.8703703703703703,
+        "pred_stego_rate": 0.8082264957264957,
+        "selection_score": 0.93603415155607,
+        "prob_summary": {
+          "all_min": 0.0068170297890901566,
+          "all_mean": 0.7663943767547607,
+          "all_max": 0.9998703002929688,
+          "raw_mean": 0.139779195189476,
+          "stego_mean": 0.818612277507782
+        },
+        "per_class": {
+          "RAW": {
+            "precision": 0.37604456824512533,
+            "recall": 0.9375,
+            "f1": 0.536779324055666,
+            "support": 144
+          },
+          "STEGO": {
+            "precision": 0.9940515532055518,
+            "recall": 0.8703703703703703,
+            "f1": 0.9281086084541809,
+            "support": 1728
+          }
+        },
+        "confusion_matrix": [
+          [
+            135,
+            9
+          ],
+          [
+            224,
+            1504
+          ]
+        ],
+        "loss": 0.2832982540130615
+      },
+      "norm_lse": {
+        "accuracy": 0.6821581196581197,
+        "balanced_accuracy": 0.8214699074074074,
+        "roc_auc": 0.969312628600823,
+        "macro_precision": 0.5957191319799687,
+        "macro_recall": 0.8214699074074074,
+        "macro_f1": 0.5577077712059754,
+        "raw_precision": 0.19319727891156463,
+        "stego_precision": 0.9982409850483729,
+        "raw_recall": 0.9861111111111112,
+        "stego_recall": 0.6568287037037037,
+        "pred_stego_rate": 0.6073717948717948,
+        "selection_score": 0.8953912680041152,
+        "prob_summary": {
+          "all_min": 0.0068170297890901566,
+          "all_mean": 0.5749372243881226,
+          "all_max": 0.9998703002929688,
+          "raw_mean": 0.06351026892662048,
+          "stego_mean": 0.6175562739372253
+        },
+        "per_class": {
+          "RAW": {
+            "precision": 0.19319727891156463,
+            "recall": 0.9861111111111112,
+            "f1": 0.323094425483504,
+            "support": 144
+          },
+          "STEGO": {
+            "precision": 0.9982409850483729,
+            "recall": 0.6568287037037037,
+            "f1": 0.7923211169284468,
+            "support": 1728
+          }
+        },
+        "confusion_matrix": [
+          [
+            142,
+            2
+          ],
+          [
+            593,
+            1135
+          ]
+        ],
+        "loss": 0.6489970088005066
+      }
+    }
+  },
+  "norm_lse": {
+    "eval_seconds": 615.86,
+    "ckpt_epoch": 10,
+    "train_pooling": "norm_lse",
+    "pooling_metrics_full": {
+      "max": {
+        "accuracy": 0.9642094017094017,
+        "balanced_accuracy": 0.904224537037037,
+        "roc_auc": 0.9825484664351851,
+        "macro_precision": 0.8610765094214319,
+        "macro_recall": 0.904224537037037,
+        "macro_f1": 0.8811326065550311,
+        "raw_precision": 0.7361963190184049,
+        "stego_precision": 0.9859566998244588,
+        "raw_recall": 0.8333333333333334,
+        "stego_recall": 0.9751157407407407,
+        "pred_stego_rate": 0.9129273504273504,
+        "selection_score": 0.943386501736111,
+        "prob_summary": {
+          "all_min": 0.007509355433285236,
+          "all_mean": 0.9123725295066833,
+          "all_max": 1.0,
+          "raw_mean": 0.23114606738090515,
+          "stego_mean": 0.9691413640975952
+        },
+        "per_class": {
+          "RAW": {
+            "precision": 0.7361963190184049,
+            "recall": 0.8333333333333334,
+            "f1": 0.7817589576547231,
+            "support": 144
+          },
+          "STEGO": {
+            "precision": 0.9859566998244588,
+            "recall": 0.9751157407407407,
+            "f1": 0.980506255455339,
+            "support": 1728
+          }
+        },
+        "confusion_matrix": [
+          [
+            120,
+            24
+          ],
+          [
+            43,
+            1685
+          ]
+        ],
+        "loss": 0.08971899747848511
+      },
+      "top2": {
+        "accuracy": 0.9535256410256411,
+        "balanced_accuracy": 0.9207175925925926,
+        "roc_auc": 0.982349537037037,
+        "macro_precision": 0.8172603985150391,
+        "macro_recall": 0.9207175925925926,
+        "macro_f1": 0.8596511789235477,
+        "raw_precision": 0.6446700507614214,
+        "stego_precision": 0.9898507462686568,
+        "raw_recall": 0.8819444444444444,
+        "stego_recall": 0.9594907407407407,
+        "pred_stego_rate": 0.8947649572649573,
+        "selection_score": 0.9515335648148148,
+        "prob_summary": {
+          "all_min": 0.007509355433285236,
+          "all_mean": 0.8913331627845764,
+          "all_max": 1.0,
+          "raw_mean": 0.18482933938503265,
+          "stego_mean": 0.9502085447311401
+        },
+        "per_class": {
+          "RAW": {
+            "precision": 0.6446700507614214,
+            "recall": 0.8819444444444444,
+            "f1": 0.7448680351906158,
+            "support": 144
+          },
+          "STEGO": {
+            "precision": 0.9898507462686568,
+            "recall": 0.9594907407407407,
+            "f1": 0.9744343226564796,
+            "support": 1728
+          }
+        },
+        "confusion_matrix": [
+          [
+            127,
+            17
+          ],
+          [
+            70,
+            1658
+          ]
+        ],
+        "loss": 0.10734505951404572
+      },
+      "norm_lse": {
+        "accuracy": 0.9433760683760684,
+        "balanced_accuracy": 0.9438657407407407,
+        "roc_auc": 0.9815337255658436,
+        "macro_precision": 0.7881562881562882,
+        "macro_recall": 0.9438657407407407,
+        "macro_f1": 0.8440426675720794,
+        "raw_precision": 0.5811965811965812,
+        "stego_precision": 0.9951159951159951,
+        "raw_recall": 0.9444444444444444,
+        "stego_recall": 0.9432870370370371,
+        "pred_stego_rate": 0.875,
+        "selection_score": 0.9626997331532922,
+        "prob_summary": {
+          "all_min": 0.007131226360797882,
+          "all_mean": 0.8693333268165588,
+          "all_max": 1.0,
+          "raw_mean": 0.10369416326284409,
+          "stego_mean": 0.9331366419792175
+        },
+        "per_class": {
+          "RAW": {
+            "precision": 0.5811965811965812,
+            "recall": 0.9444444444444444,
+            "f1": 0.7195767195767195,
+            "support": 144
+          },
+          "STEGO": {
+            "precision": 0.9951159951159951,
+            "recall": 0.9432870370370371,
+            "f1": 0.9685086155674391,
+            "support": 1728
+          }
+        },
+        "confusion_matrix": [
+          [
+            136,
+            8
+          ],
+          [
+            98,
+            1630
+          ]
+        ],
+        "loss": 0.14356748759746552
+      }
+    }
+  }
+}
